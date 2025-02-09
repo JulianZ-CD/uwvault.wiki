@@ -1,6 +1,6 @@
 ## 在supabase的dashboard的authentication模块中可以配置邮件模板
 ![image](https://github.com/user-attachments/assets/9722710e-6fc1-4d15-b12d-99383bdc55e7)
-## 需要配置的是Confirm signup和Reset Password功能的邮件模板
+需要配置的是Confirm signup和Reset Password功能的邮件模板
 ### Confirm signup
 ```html
 <!DOCTYPE html>
