@@ -73,7 +73,7 @@
 <body>
   <div class="container">
     <div class="logo">
-      <!-- 如果有logo图片，可以使用下面的img标签 -->
+      <!-- If you have a logo image, you can use the following img tag -->
       <!-- <img src="logo-url" alt="UWVault Logo"> -->
       <h1 style="color: #2563eb; margin: 0;">UWVault</h1>
     </div>
