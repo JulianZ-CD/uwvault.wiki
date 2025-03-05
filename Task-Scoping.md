@@ -5,7 +5,7 @@ As a new student, I want to register for an account using my university email, s
 
 **Tasks:**
 1. **Backend:**
-   - Design the API endpoint for user registration (e.g., `/api/register`).
+   - Design the API endpoint for user registration.
    - Implement email validation logic to ensure the registration email is a valid university email (e.g., via domain verification).
    - Store user information in the database (including email, password hash, registration time, etc.).
    - Implement the functionality to send a verification email (for account activation).
@@ -29,7 +29,7 @@ As a registered user, I want to change my username and password.
 
 **Tasks:**
 1. **Backend:**
-   - Design the API endpoint for updating username and password (e.g., `/api/profile/update`).
+   - Design the API endpoint for updating username and password.
    - Implement username update logic (check if the username already exists).
    - Implement password update logic (verify the old password, hash the new password).
    - Ensure the security of update operations (e.g., requiring user re-authentication).
@@ -52,7 +52,7 @@ As an admin, I want to view and manage all user accounts, so that I can maintain
 
 **Tasks:**
 1. **Backend:**
-   - Design API endpoints for admin user management (e.g., `/api/admin/users`).
+   - Design API endpoints for admin user management.
    - Implement permission control to ensure only admins can access these endpoints.
    - Implement functionality to query, update, and delete user accounts.
    - Add logging to track admin actions.
