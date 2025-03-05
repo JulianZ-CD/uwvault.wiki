@@ -22,7 +22,6 @@ As a new student, I want to register for an account using my university email, s
    - Write frontend unit tests (e.g., form validation logic).
    - Write end-to-end tests (simulating the user registration flow).
 
----
 
 ### **2. Profile Management**
 **User Story:**  
@@ -46,7 +45,6 @@ As a registered user, I want to change my username and password.
    - Write frontend unit tests (e.g., form validation logic).
    - Write end-to-end tests (simulating the user flow for updating username and password).
 
----
 
 ### **3. Admin User Management**
 **User Story:**  
