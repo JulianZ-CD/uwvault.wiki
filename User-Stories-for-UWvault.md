@@ -4,7 +4,7 @@
   - As a new student, I want to register for an account using my university email, so that I can access course materials specific to my institution.
 
 - **Profile Management**
-  - As a registered user, I want to set my course preferences and academic interests, so that I receive more relevant resource recommendations.
+  - As a registered user, I want to change my username and password.
 
 - **Admin User Management**
   - As an admin, I want to view and manage all user accounts, so that I can maintain the integrity of the platform.
