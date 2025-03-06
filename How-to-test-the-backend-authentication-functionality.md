@@ -4,6 +4,14 @@
 ### Secondly, disable the Confirm email feature.
 ![image](https://github.com/user-attachments/assets/e41505bd-12a7-4036-83d3-2bd96cc5bca8)
 
+## Admin account configuration
+Configure the administrator account in the environment file to automate the deletion of test accounts.
+
+```
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+```
+
 ## Test command
 ### Run individually
 ```powershell
