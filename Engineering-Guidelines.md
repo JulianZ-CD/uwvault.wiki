@@ -372,6 +372,25 @@ chore: improve code formatting and consistency in files
 
 </details>
 
+## 分支管理
+
+```bash
+# 更新 main 分支
+git checkout main
+git pull
+
+# 切换回 feat 分支
+git checkout feat
+
+# 将 feat 分支 rebase 到最新的 main 上
+git rebase main
+
+# 解决可能的冲突
+# ...
+
+# 将变基后的分支强制推送到远程
+git push --force-with-lease
+```
 
 ## 代码建议
 
